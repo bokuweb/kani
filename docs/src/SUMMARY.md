@@ -22,6 +22,7 @@
   - [List Kani Metadata](./reference/list.md)
   - [Experimental features](./reference/experimental/experimental-features.md)
     - [Automatic Harness Generation](./reference/experimental/autoharness.md)
+    - [Bounded collection models](./reference/experimental/collections.md)
     - [Coverage](./reference/experimental/coverage.md)
     - [Stubbing](./reference/experimental/stubbing.md)
     - [Contracts](./reference/experimental/contracts.md)
